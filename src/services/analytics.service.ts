@@ -37,7 +37,7 @@ export const generateInterviewAnalytics = async (payload: {
     const prompt = getInterviewAnalyticsPrompt(interviewTranscript, mainInterviewQuestions);
 
     const baseCompletion = await openai.chat.completions.create({
-      model: "gpt-4o",
+      model: "gpt-6-luna",
       messages: [
         {
           role: "system",

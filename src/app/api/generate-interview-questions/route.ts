@@ -17,7 +17,7 @@ export async function POST(req: Request) {
 
   try {
     const baseCompletion = await openai.chat.completions.create({
-      model: "gpt-4o",
+      model: "gpt-6-luna",
       messages: [
         {
           role: "system",
